@@ -1,4 +1,8 @@
-# Matriz de sesiones
+#Nombre: Brayan Alexander Gil Pardo
+#Grupo:  213022_736
+#Programa: Fundamentos de Programacion
+#Codigo Fuente: Autoria Propia
+# Programa Matriz de sesiones
 sesiones = [
     ["C001", 250, 12],
     ["C002", 45, 2],
